@@ -8,9 +8,9 @@ To unlock RouteIT for unlimited use, a **€2.50** payment is required, after wh
 
 > **Your User ID is a random generation of numbers and letters, it does not provide me with any user information. The only purpose of this User ID is to generate your unique unlock code that will only work for your device. The user ID and unlock code are never sent over the internet during app use, they are stored and used on the device only.**
 
-> Once RouteIT has been added as an active data field and initialised at least once, this Unique User ID will appear in your settings file in the section shown below.
+> Once RouteIT has been added as an active data field and initialised at least once, this Unique User ID will appear in your settings file as shown here:
 
-
+![](https://github.com/BenjaminCIQ/RouteIT/blob/main/USERID.jpg?raw=true)
 
 **2. Payment**
 > Once you have found your User ID, a **€2.50** payment can be made to [paypal.me/BenjaminHpay](https://www.paypal.com/paypalme/BenjaminHpay/2.50eur). You need to add your USER ID as a note for the payment. Make sure that the email address you want the user code sent to is in your paypal contact info. Otherwise, add your desired email address into the note as well.
