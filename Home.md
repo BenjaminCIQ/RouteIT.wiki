@@ -1,7 +1,7 @@
 # **RouteIT Payment Instructions**
 
 RouteIT Trial version runs for 20 minutes per activity before prompting payment. Restarting activity resets trial period. A trial banner is also displayed at the beginning of an activity. Otherwise, the trial version has the full functionality of RouteIT, with route navigation and customizable data fields.
-To unlock RouteIT for unlimited use, a **€2.50** payment is required, after which I will send you an unlock code.
+To unlock RouteIT for unlimited use, a **€2.50** payment is required, after which I will send you an unlock code. Instructions for the payment process is as follows:
 
 **1. Finding Your Unique User ID**
 > To generate an unlock code that only works for RouteIT on your device, you need to send me your unique User ID for RouteIT. If someone else tries to use this unlock code on their watch, the unlock code will not match their user ID.
@@ -21,7 +21,11 @@ To unlock RouteIT for unlimited use, a **€2.50** payment is required, after wh
 
 > Once you receive the User Code via email, it can be copied into the settings file under "User code".
 ![](https://github.com/BenjaminCIQ/RouteIT/blob/main/USERCODE.jpg?raw=true)
+
 > A correctly entered user code will cause the "Trial Version" banner at app start to disappear. 
-> This user code will remain in place across updated versions. When RouteIT is deleted and re-installed, the stored settings are also deleted and so the code will disappear. However, the same code will work to re-unlock the app, so please keep the code stored safely somewhere other than in the settings file.
-> Unfortunately the code is for a single device only. A different device will require a new purchase of an user code. This includes if you upgrade to a new device.
+
+## **Important Information to Note**
+> * You user code will remain in place across updated versions. When RouteIT is deleted and re-installed, the stored settings are also deleted and so the code will disappear. However, the same code will work to re-unlock the app, so please keep the code stored safely somewhere other than in the settings file.
+
+> * Unfortunately the code is for a single device only. A different device will require a new purchase of an user code. This includes if you upgrade to a new device.
 
