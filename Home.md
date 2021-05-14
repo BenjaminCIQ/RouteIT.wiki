@@ -10,7 +10,7 @@ To unlock RouteIT for unlimited use, a **€2.50** payment is required, after wh
 
 > Once RouteIT has been added as an active data field and initialised at least once, this Unique User ID will appear in your settings file as shown here:
 
-![](https://github.com/BenjaminCIQ/RouteIT/blob/main/USERID.jpg?raw=true)
+<img src="https://github.com/BenjaminCIQ/RouteIT/blob/main/USERID.jpg" alt="" width="400">
 
 **2. Payment**
 > Once you have found your User ID, a **€2.50** payment can be made to [paypal.me/BenjaminHpay](https://www.paypal.com/paypalme/BenjaminHpay/2.50eur). You need to add your USER ID as a note for the payment. Make sure that the email address you want the user code sent to is in your paypal contact info. Otherwise, add your desired email address into the note as well.
@@ -20,7 +20,8 @@ To unlock RouteIT for unlimited use, a **€2.50** payment is required, after wh
 **3. Entering your User Code to Unlock RouteIT**
 
 > Once you receive the User Code via email, it can be copied into the settings file under "User code".
-![](https://github.com/BenjaminCIQ/RouteIT/blob/main/USERCODE.jpg?raw=true)
+
+<img src="https://github.com/BenjaminCIQ/RouteIT/blob/main/USERCODE.jpg" alt="" width="400">
 
 > A correctly entered user code will cause the "Trial Version" banner at app start to disappear. 
 
