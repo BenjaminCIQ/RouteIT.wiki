@@ -19,7 +19,8 @@ To unlock RouteIT for unlimited use, a **€2.50** payment is required, after wh
 
 **3. Entering your User Code to Unlock RouteIT**
 
-> Once you receive the User Code via email, it can be copied into the settings file under "User code" as shown below.
+> Once you receive the User Code via email, it can be copied into the settings file under "User code".
+![](https://github.com/BenjaminCIQ/RouteIT/blob/main/USERCODE.jpg?raw=true)
 > A correctly entered user code will cause the "Trial Version" banner at app start to disappear. 
 > This user code will remain in place across updated versions. When RouteIT is deleted and re-installed, the stored settings are also deleted and so the code will disappear. However, the same code will work to re-unlock the app, so please keep the code stored safely somewhere other than in the settings file.
 > Unfortunately the code is for a single device only. A different device will require a new purchase of an user code. This includes if you upgrade to a new device.
